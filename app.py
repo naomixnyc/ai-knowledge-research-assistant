@@ -146,9 +146,13 @@ if "user_notes" not in st.session_state:
 
 # ----------------- SIDEBAR CONFIG -----------------
 with st.sidebar:
-    st.image("https://img.icons8.com/fluency/96/search-database.png", width=64)
-    st.markdown("### Assistant Configuration")
-    
+    # st.image("https://img.icons8.com/fluency/96/search-database.png", width=64)
+    # st.markdown("### Assistant Configuration")
+    st.markdown(
+    "<div style='font-size: 48px; text-align: center;'>🔍</div>",
+    unsafe_allow_html=True
+    )
+
     # API Key Configuration
     env_api_key = os.environ.get("GEMINI_API_KEY", "")
     
@@ -323,7 +327,7 @@ with col_right:
             st.markdown(
                 """
                 <div style="text-align: center; padding: 3rem 1.5rem;">
-                    <img src="https://img.icons8.com/fluency/96/empty-box.png" width="80" style="margin-bottom:1.5rem;"/>
+                    <div style="font-size:80px; margin-bottom:1.5rem;">📂</div>
                     <h4>No Research Brief Generated Yet</h4>
                     <p style="color: #64748b; font-size: 0.95rem; max-width: 400px; margin: 0 auto 1.5rem auto;">
                         To compile a research brief, configure your API key, define a topic, upload source documents, and trigger the analysis.
