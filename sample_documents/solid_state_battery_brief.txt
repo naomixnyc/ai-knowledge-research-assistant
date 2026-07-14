@@ -1,0 +1,19 @@
+# SOLID-STATE BATTERY TECHNOLOGY AND MANUFACTURING OUTLOOK
+
+## Summary
+Solid-state batteries (SSBs) represent the holy grail of EV range, safety, and charge times. By replacing flammable liquid electrolytes with solid alternatives, SSBs offer high energy density and eliminate thermal runaway risks.
+
+## Key Technical Specifications
+- **Energy Density**: Current lithium-ion cells top out around 250-300 Wh/kg. Solid-state lithium-metal cells are targeting 450-500 Wh/kg.
+- **Charging Times**: Target 10% to 80% charge in under 10 minutes without accelerating dendrite formation.
+- **Operating Temperature**: Traditional cells perform poorly in freezing climates. SSBs demonstrate stability from -30°C to 100°C.
+
+## Industry Competitors & Roadmap
+1. **Toyota**: Partnered with Idemitsu Kosan to mass-produce sulfide-based solid electrolytes. Target commercialization: 2027-2028.
+2. **QuantumScape**: Developing anodeless ceramic separator technology. Shipped Alpha-2 prototype cells in early 2024 to automotive partners.
+3. **Solid Power**: Developing sulfide-based technology. Has delivered test cells to BMW for qualification testing.
+
+## Unresolved Engineering Challenges
+- **Volume Expansion**: Lithium-metal anodes expand and contract significantly during charge/discharge, leading to void formation or cracking.
+- **Manufacturing Pressures**: Sulfide-based solid-state batteries require extremely high pressure (up to 5-10 MPa) during assembly and operation to maintain interfacial contact.
+- **Moisture Sensitivity**: Sulfides react with moisture to produce toxic hydrogen sulfide (H2S) gas, necessitating dry-room environments with dew points below -40°C.
